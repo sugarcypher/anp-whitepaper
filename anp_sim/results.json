@@ -1,0 +1,75 @@
+{
+  "epidemic": {
+    "n": 30,
+    "detected": 30,
+    "forecast_before_impact": 29,
+    "lead_windows_mean": 5.53,
+    "lead_windows_median": 4,
+    "lead_min_max": [
+      0,
+      13
+    ],
+    "modes": {
+      "spike": 15,
+      "pooled20": 15
+    },
+    "stats_fired": {
+      "dW": 19,
+      "D": 11
+    }
+  },
+  "surgical": {
+    "n": 30,
+    "detected": 29,
+    "forecast_before_impact": 29,
+    "lead_windows_mean": 6.21,
+    "lead_windows_median": 5,
+    "lead_min_max": [
+      3,
+      14
+    ],
+    "modes": {
+      "spike": 28,
+      "pooled20": 1
+    },
+    "stats_fired": {
+      "dW": 27,
+      "D": 2
+    }
+  },
+  "slow_low": {
+    "n": 30,
+    "detected": 12,
+    "forecast_before_impact": 12,
+    "lead_windows_mean": 29.33,
+    "lead_windows_median": 26,
+    "lead_min_max": [
+      6,
+      85
+    ],
+    "modes": {
+      "spike": 11,
+      "pooled60": 1
+    },
+    "stats_fired": {
+      "dW": 10,
+      "D": 2
+    }
+  },
+  "patch_storm_good": {
+    "n": 30,
+    "false_forecasts": 5
+  },
+  "patch_storm_bad": {
+    "n": 30,
+    "false_forecasts": 2
+  },
+  "ablation_surgical_entropy_only": {
+    "n": 30,
+    "detected": 0
+  },
+  "ablation_surgical_full_vector": {
+    "n": 30,
+    "detected": 29
+  }
+}
